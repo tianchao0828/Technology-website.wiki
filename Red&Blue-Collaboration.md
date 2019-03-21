@@ -1,6 +1,6 @@
-# 技术支持
-### 如果您在游戏过程中有任何疑问请联系我们：
+# Technical Support
+### If you have any questions during the game, please contact us：
 
-邮箱：m13289349804@163.com
+mail：m13289349804@163.com
 
-电话：+8613289349804
+tel：+8613289349804
